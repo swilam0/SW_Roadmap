@@ -2,8 +2,6 @@
 
 An interactive, comprehensive tracking tool for developers on the path to becoming Senior Software Engineers.
 
-![Roadmap Preview](https://via.placeholder.com/800x400.png?text=Software+Engineer+Roadmap)
-
 ## 🚀 Features
 
 - **8 Comprehensive Phases:** From Programming Foundations to Advanced System Design & Kubernetes.
