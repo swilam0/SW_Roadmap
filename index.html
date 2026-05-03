@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Software Engineer Senior Roadmap</title>
+<link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500&family=Syne:wght@400;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div class="app">
+
+  <div class="top-bar">
+    <div class="title-block">
+      <h1>Software Engineer Senior Roadmap</h1>
+      <p>// zero → senior engineer &nbsp;·&nbsp; one stack &nbsp;·&nbsp; no repetition &nbsp;·&nbsp; progress saved</p>
+      <div class="stack-pills">
+        <span class="pill">TypeScript</span>
+        <span class="pill">React</span>
+        <span class="pill">Next.js</span>
+        <span class="pill">NestJS</span>
+        <span class="pill">PostgreSQL</span>
+        <span class="pill">Redis</span>
+        <span class="pill">Docker</span>
+        <span class="pill">AWS</span>
+        <span class="pill">Kubernetes</span>
+        <span class="pill">CI/CD</span>
+      </div>
+    </div>
+    <div class="stats">
+      <div class="stat"><div class="stat-num" id="sTodo" style="color:var(--text2)">0</div><div class="stat-label">Todo</div></div>
+      <div class="stat"><div class="stat-num" id="sProgress" style="color:var(--blue)">0</div><div class="stat-label">Active</div></div>
+      <div class="stat"><div class="stat-num" id="sDone" style="color:var(--green)">0</div><div class="stat-label">Done</div></div>
+      <div class="stat"><div class="stat-num" id="sPct" style="color:var(--amber)">0%</div><div class="stat-label">Done %</div></div>
+    </div>
+  </div>
+
+  <div class="overall-progress">
+    <div class="op-row">
+      <span class="op-label">overall progress — zero to senior</span>
+      <span class="op-pct" id="opPct">0%</span>
+    </div>
+    <div class="op-bar"><div class="op-fill" id="opFill" style="width:0%"></div></div>
+  </div>
+
+  <div class="phase-tabs" id="phaseTabs"></div>
+  <div class="phase-header" id="phaseHeader"></div>
+  <div class="kanban" id="kanban"></div>
+
+  <div class="footer">
+    <div style="display:flex;gap:14px;flex-wrap:wrap">
+      <div class="footer-item">phases: <span>8</span></div>
+      <div class="footer-item">total days: <span>~120 days @ 4hrs/day</span></div>
+      <div class="footer-item">stack: <span>TS · React · Next.js · NestJS · PostgreSQL · Redis · Docker · AWS · K8s</span></div>
+    </div>
+    <div style="display:flex;gap:8px;align-items:center">
+      <span class="save-indicator" id="saveIndicator">✓ saved</span>
+      <button class="reset-btn" onclick="resetAll()">reset progress</button>
+    </div>
+  </div>
+
+</div>
+<script src="script.js"></script>
+</body>
+</html>
